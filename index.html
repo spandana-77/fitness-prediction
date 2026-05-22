@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>Fitness Provider AI</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <nav class="navbar">
+    <h2>🏋️ Fitness Provider</h2>
+
+    <button id="themeBtn">
+      🌙 Dark
+    </button>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1>
+        Personalized Diet & Fitness Recommendations
+      </h1>
+
+      <p>
+        AI-powered health analysis and fitness insights.
+      </p>
+    </div>
+  </section>
+
+  <section class="predict-section">
+
+    <div class="form-card">
+
+      <h3>Enter Your Details</h3>
+
+      <div class="form-grid">
+
+        <input id="age" placeholder="Age" />
+        <input id="gender" placeholder="Gender" />
+        <input id="weight" placeholder="Weight (kg)" />
+        <input id="height" placeholder="Height (cm)" />
+        <input id="disease" placeholder="Disease Type" />
+        <input id="activity" placeholder="Activity Level" />
+
+      </div>
+
+      <button id="predictBtn">
+        Predict Now
+      </button>
+
+    </div>
+
+    <div class="result-card">
+
+      <h3>Your Results</h3>
+
+      <div id="result">
+        Fill form and click predict.
+      </div>
+
+    </div>
+
+  </section>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
